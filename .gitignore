@@ -1,0 +1,14 @@
+data/raw/
+data/processed/
+results/checkpoints/
+results/metrics/
+weights/
+*.pth
+*.pt
+*.npy
+*.npz
+*.mp4
+*.avi
+__pycache__/
+venv/
+.venv/

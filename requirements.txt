@@ -1,0 +1,41 @@
+# Python 3.10 (venv d'origine : 3.10.12)
+
+# Core deep learning (build CUDA 12.4 : pip install ... --index-url https://download.pytorch.org/whl/cu124)
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+
+# Mamba
+mamba-ssm==2.3.0
+causal-conv1d==1.6.0
+
+# Scientific computing
+numpy==2.2.6
+scipy==1.15.3
+pandas==2.3.3
+
+# Computer vision
+opencv-python==5.0.0.93
+ultralytics==8.4.183
+pillow==12.2.0
+
+# Machine learning
+scikit-learn==1.7.2
+
+# Données OmniFall (preprocessing/make_windows.py, check_omnifall_vs_native.py)
+datasets==5.0.0
+
+# Visualization
+matplotlib==3.10.9
+seaborn==0.13.2
+python-pptx==1.0.2
+
+# Utilities
+PyYAML==6.0.3
+tqdm==4.68.3
+einops==0.8.2
+
+# Optional but used by Mamba/PyTorch builds
+ninja==1.13.0
+
+# Retiré : torch-geometric==2.7.0 (absent du venv et importé nulle part dans le code)
